@@ -8,13 +8,12 @@ const fs = require("fs");
 
 // Keep this in sync with the tiers in public/index.html (same order!). null = any amount accepted.
 const TIERS = [
-  { status: "Member", price: 5000 },
-  { status: "Distributor", price: 10000 },
-  { status: "Manager", price: 20000 },
-  { status: "Senior Manager", price: 30000 },
+  { status: "Member", price: 2000 },
+  { status: "Distributor / Manager", price: 5000 },
+  { status: "Senior Manager", price: 20000 },
   { status: "Executive Manager", price: 50000 },
   { status: "Director", price: 100000 },
-  { status: "World-Team", price: null }
+  { status: "World-Team", price: 200000 }
 ];
 
 const env = (k, d) => process.env[k] || d;
