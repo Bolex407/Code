@@ -77,16 +77,15 @@
     eventVenue: "Ibadan City (exact location to be announced)",
     businessName: "Orchestra",
     currency: "NGN",
-    // Price for each status, in Naira. These amounts are PLACEHOLDERS: replace them with your real prices.
+    // Price for each status, in Naira. Keep identical (same order) to TIERS in netlify/functions/flutterwave-webhook.js.
     // Set price to null to let people with that status enter any amount.
     tiers: [
-      { status: "Member",           price: 5000 },
-      { status: "Distributor",      price: 10000 },
-      { status: "Manager",          price: 20000 },
-      { status: "Senior Manager",   price: 30000 },
-      { status: "Executive Manager",price: 50000 },
-      { status: "Director",         price: 100000 },
-      { status: "World-Team",        price: null }
+      { status: "Member",                price: 2000 },
+      { status: "Distributor / Manager", price: 5000 },
+      { status: "Senior Manager",        price: 20000 },
+      { status: "Executive Manager",     price: 50000 },
+      { status: "Director",              price: 100000 },
+      { status: "World-Team",            price: 200000 }
     ],
     successUrl: null                                 // optional, e.g. "https://yoursite.com/thank-you"
   };
