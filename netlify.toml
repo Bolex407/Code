@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  # lets the ticket email attach the logo
+  included_files = ["netlify/functions/logo.png"]
