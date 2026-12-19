@@ -45,8 +45,8 @@ GOING LIVE
 - Replace the public key in index.html with the live one (FLWPUBK-...).
 - Replace FLW_SECRET_KEY in Netlify with the live secret key.
 - Set the webhook URL + secret hash in LIVE mode too, then redeploy and make one small real payment.
-- Replace the PLACEHOLDER prices in BOTH public/index.html (tiers) and netlify/functions/flutterwave-webhook.js (TIERS).
-  Keep them identical and in the same order.
+- Ticket prices live in BOTH public/index.html (tiers) and netlify/functions/flutterwave-webhook.js (TIERS).
+  If you change one, change the other (same order).
 
 NOTES
 - Gmail sends about 500 emails/day. For more, use Brevo, Zoho or Resend SMTP (change SMTP_* values only).
