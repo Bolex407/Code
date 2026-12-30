@@ -1,0 +1,1 @@
+window.PAYSTACK_PUBLIC_KEY = "pk_test_efebcfc1a1356747785896796d1d7544e9e88fbe";
