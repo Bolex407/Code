@@ -1,1 +1,1 @@
-window.PAYSTACK_PUBLIC_KEY = "pk_test_efebcfc1a1356747785896796d1d7544e9e88fbe";
+window.PAYSTACK_PUBLIC_KEY = "pk_live_329054bf977c5a88d525aa81b8262ada97ec85ab";
